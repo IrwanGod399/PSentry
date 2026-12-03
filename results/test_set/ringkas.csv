@@ -1,0 +1,2 @@
+malicious,benign,deteksi,deteksi_pct,dikenal,tidak_dikenal,tidak_dikenal_pct,alarm_palsu,akurasi,presisi,recall,f1,detik_median_dikenal,detik_median_tidak_dikenal,lolos,alarm
+50,50,42/50,84.0,27/27,15/23,65.2,0/50,0.92,1.0,0.84,0.913,7.0,11.0,"hm_036,hm_042,hm_043,hm_031,hm_044,hm_047,hm_073,hm_075",

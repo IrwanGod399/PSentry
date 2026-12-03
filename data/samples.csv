@@ -1,0 +1,242 @@
+run_id,label,family,source,paper_set,sha256,script,exit_code
+ben_001,benign,,admin script written by the authors,train,,01-Get-SystemInfo.ps1,0x0
+ben_002,benign,,admin script written by the authors,train,,02-Get-DiskUsage.ps1,0x0
+ben_003,benign,,admin script written by the authors,train,,03-Get-SystemUptime.ps1,0x0
+ben_005,benign,,admin script written by the authors,train,,05-Get-BatteryStatus.ps1,0x0
+ben_007,benign,,admin script written by the authors,train,,07-Find-DuplicateFiles.ps1,0x0
+ben_009,benign,,admin script written by the authors,train,,09-Compress-OldFiles.ps1,0x0
+ben_010,benign,,admin script written by the authors,train,,10-Sort-FilesByExtension.ps1,0x0
+ben_011,benign,,admin script written by the authors,train,,11-Get-FolderSizeReport.ps1,0x0
+ben_012,benign,,official installer,train,,dotnet-install.ps1,0x0
+ben_013,benign,,official installer,test,,download_bundled_julia.ps1,
+ben_014,benign,,official installer,train,,deno.ps1,0x0
+ben_015,benign,,official installer,test,,bun-install.ps1,0x0
+ben_016,benign,,official installer,test,,pnpm-install.ps1,0x0
+ben_017,benign,,official installer,train,,pixi-install.ps1,0x0
+ben_018,benign,,official installer,train,,chocolatey-install.ps1,0x0
+ben_019,benign,,official installer,train,,14-vcpkg-bootstrap.ps1,0x1
+ben_020,benign,,official installer,test,,install-rustup.ps1,0x0
+ben_021,benign,,official installer,train,,0_install-git.ps1,0x0
+ben_022,benign,,official installer,test,,install-powershell.ps1,0x0
+ben_023,benign,,official installer,test,,scoop-installer.ps1,0x0
+ben_024,benign,,official installer,train,,install-scoop.ps1,0x0
+ben_025,benign,,open-source admin script,train,,ping-local-devices.ps1,0x0
+ben_026,benign,,open-source admin script,train,,0_check-network.ps1,0x0
+ben_027,benign,,open-source admin script,test,,scan-ports.ps1,
+ben_028,benign,,open-source admin script,test,,list-internet-ip.ps1,0x0
+ben_029,benign,,open-source admin script,train,,list-system-info.ps1,0x0
+ben_030,benign,,open-source admin script,train,,0_check-hardware.ps1,0x0
+ben_031,benign,,open-source admin script,train,,measure-QuickSort.ps1,
+ben_032,benign,,official installer,test,,7Zip.ps1,
+ben_033,benign,,official installer,train,,Firefox_Setup.exe.ps1,0x0
+ben_034,benign,,other public script,train,,Remove-TemporaryFiles.ps1,0x0
+ben_035,benign,,other public script,train,,Get_Focus_Assist_Status.ps1,0x0
+ben_036,benign,,admin script written by the authors,train,,14-Get-ListeningPorts.ps1,0x0
+ben_038,benign,,admin script written by the authors,train,,16-Export-ErrorEventLog.ps1,0x0
+ben_039,benign,,admin script written by the authors,train,,17-Get-TopProcessReport.ps1,0x0
+ben_042,benign,,admin script written by the authors,train,,20-New-RandomPassword.ps1,0x0
+ben_044,benign,,admin script written by the authors,train,,22-Start-SimpleTimer.ps1,
+ben_046,benign,,admin script written by the authors,train,,24-Measure-CodeLines.ps1,0x0
+hb_001,benign,,official installer,train,,hb_001_uv-install.ps1,0x0
+hb_002,benign,,official installer,train,,hb_002_ohmyposh-install.ps1,0x0
+hb_003,benign,,official installer,train,,hb_003_chezmoi-install.ps1,0x1
+hb_004,benign,,official installer,train,,hb_004_dprint-install.ps1,0x0
+hb_005,benign,,official installer,train,,hb_005_cargo-binstall-install.ps1,0x0
+hb_006,benign,,official installer,train,,hb_006_claude-code-install.ps1,0x0
+hb_007,benign,,official installer,train,,hb_007_ollama-install.ps1,
+hb_008,benign,,official installer,test,,hb_008_hf-cli-install.ps1,0x1
+hb_009,benign,,official installer,train,,hb_009_install-pyenv-win.ps1,0x0
+hb_010,benign,,official installer,train,,hb_010_installcredprovider.ps1,0x0
+hb_011,benign,,official installer,train,,hb_011_install-azd.ps1,0x0
+hb_012,benign,,official installer,test,,hb_012_wasmer-install.ps1,
+hb_013,benign,,official installer,train,,hb_013_pulumi-install.ps1,0x0
+hb_014,benign,,open-source admin script,train,,hb_014_list-processes.ps1,0x0
+hb_015,benign,,open-source admin script,test,,hb_015_list-services.ps1,0x0
+hb_016,benign,,open-source admin script,train,,hb_016_list-installed-software.ps1,0x0
+hb_017,benign,,open-source admin script,test,,hb_017_list-environment-variables.ps1,0x0
+hb_018,benign,,open-source admin script,train,,hb_018_list-user-accounts.ps1,0x0
+hb_019,benign,,open-source admin script,train,,hb_019_list-network-connections.ps1,0x0
+hb_020,benign,,open-source admin script,test,,list-dns-servers.ps1,0x0
+hb_021,benign,,open-source admin script,train,,hb_021_list-installed-hotfixes.ps1,0x0
+hb_022,benign,,open-source admin script,train,,hb_022_list-powershell-modules.ps1,0x0
+hb_023,benign,,open-source admin script,train,,hb_023_check-os.ps1,0x0
+hb_024,benign,,open-source admin script,train,,hb_024_check-uptime.ps1,0x0
+hb_025,benign,,open-source admin script,train,,hb_025_list-tasks.ps1,0x0
+hb_026,benign,,open-source admin script,test,,hb_026_measure-MergeSort.ps1,0x0
+hb_027,benign,,open-source admin script,train,,hb_027_check-pending-reboot.ps1,0x0
+hb_028,benign,,open-source admin script,train,,hb_028_list-defender-settings.ps1,0x0
+hb_029,benign,,open-source admin script,train,,hb_029_new-passwords.ps1,0x0
+hb_030,benign,,open-source admin script,test,,hb_030_list-weather.ps1,0x0
+hb_031,benign,,open-source admin script,test,,hb_031_add-firewall-rules.ps1,0x0
+hb_032,benign,,open-source admin script,test,,hb_032_change-wallpaper.ps1,0x1
+hb_033,benign,,open-source admin script,test,,hb_033_check-dns.ps1,0x1
+hb_034,benign,,open-source admin script,test,,hb_034_check-vpn.ps1,0x0
+hb_035,benign,,open-source admin script,train,,hb_035_convert-ps2bat.ps1,0x0
+hb_036,benign,,open-source admin script,test,,hb_036_disable-ipv6.ps1,0x0
+hb_037,benign,,open-source admin script,train,,hb_037_enable-god-mode.ps1,0x0
+hb_038,benign,,open-source admin script,train,,hb_038_get-sha256.ps1,0x0
+hb_039,benign,,open-source admin script,test,,hb_039_install-chrome.ps1,0x1
+hb_040,benign,,open-source admin script,test,,hb_040_install-firefox.ps1,0x1
+hb_041,benign,,open-source admin script,test,,hb_041_install-github-cli.ps1,0x1
+hb_042,benign,,open-source admin script,test,,hb_042_install-power-toys.ps1,0x1
+hb_043,benign,,open-source admin script,test,,hb_043_install-ssh-client.ps1,0x1
+hb_044,benign,,open-source admin script,test,,hb_044_install-visual-studio-code.ps1,0x1
+hb_045,benign,,open-source admin script,test,,hb_045_install-vlc.ps1,0x1
+hb_046,benign,,open-source admin script,train,,hb_046_install-windows-terminal.ps1,0x1
+hb_047,benign,,open-source admin script,test,,hb_047_install-zoom.ps1,0x1
+hb_048,benign,,open-source admin script,train,,hb_048_list-network-shares.ps1,0x0
+hb_049,benign,,open-source admin script,test,,hb_049_list-wifi.ps1,0x0
+hb_050,benign,,open-source admin script,train,,hb_050_lock-desktop.ps1,0x0
+hb_051,benign,,open-source admin script,test,,hb_051_new-power-plan.ps1,0x0
+hb_052,benign,,open-source admin script,test,,hb_052_new-reboot-task.ps1,
+hb_053,benign,,open-source admin script,test,,hb_053_new-restore-point.ps1,0x1
+hb_054,benign,,open-source admin script,train,,hb_054_new-shortcut.ps1,0x0
+hb_055,benign,,open-source admin script,test,,hb_055_new-ssh-key.ps1,
+hb_056,benign,,open-source admin script,test,,hb_056_new-user.ps1,0x1
+hb_057,benign,,open-source admin script,test,,hb_057_ping-internet.ps1,0x1
+hb_058,benign,,open-source admin script,train,,hb_058_remove-print-jobs.ps1,0x0
+hb_059,benign,,open-source admin script,test,,hb_059_restart-network-adapters.ps1,0x0
+hb_060,benign,,open-source admin script,test,,hb_060_scan-network.ps1,0x0
+hb_061,benign,,open-source admin script,test,,hb_061_send-tcp.ps1,0x0
+hb_062,benign,,open-source admin script,test,,hb_062_send-udp.ps1,0x0
+hb_063,benign,,open-source admin script,train,,hb_063_set-wallpaper.ps1,0x0
+hb_064,benign,,open-source admin script,test,,hb_064_turn-volume-up.ps1,0x0
+hb_065,benign,,open-source admin script,test,,hb_065_uninstall-bloatware.ps1,0x0
+hb_066,benign,,open-source admin script,test,,hb_066_watch-host.ps1,
+hb_067,benign,,open-source admin script,test,,hb_067_write-rot13.ps1,0x0
+hb_068,benign,,official installer,test,,hb_068_winget-install.ps1,0x0
+hb_069,benign,,official installer,train,,hb_069_aider-install.ps1,0x0
+hb_070,benign,,official installer,test,,hb_070_Edge.ps1,0x0
+hb_071,benign,,official installer,test,,hb_071_VSCode.ps1,0x0
+hb_072,benign,,official installer,test,,hb_072_Chrome_Setup.msi.ps1,0x0
+hb_073,benign,,installer written by the authors,not_used,,hb_073_install-aws-cli.ps1,0x0
+hb_074,benign,,installer written by the authors,train,,hb_074_install-azure-cli.ps1,
+hb_075,benign,,installer written by the authors,not_used,,hb_075_install-github-cli.ps1,0x0
+hb_076,benign,,installer written by the authors,not_used,,hb_076_install-go.ps1,0x0
+hb_077,benign,,installer written by the authors,not_used,,hb_077_install-kubectl-helm.ps1,0x0
+hb_078,benign,,installer written by the authors,not_used,,hb_078_install-miniconda.ps1,0x0
+hb_079,benign,,installer written by the authors,train,,hb_079_install-nodejs.ps1,0x0
+hb_080,benign,,installer written by the authors,not_used,,hb_080_install-notepadpp.ps1,0x0
+hb_081,benign,,installer written by the authors,not_used,,hb_081_install-psgallery-modules.ps1,0x0
+hb_082,benign,,installer written by the authors,not_used,,hb_082_install-putty.ps1,0x0
+hb_083,benign,,installer written by the authors,test,,hb_083_install-python.ps1,0x0
+hb_084,benign,,installer written by the authors,train,,hb_084_install-sysinternals.ps1,0x0
+hb_085,benign,,installer written by the authors,test,,hb_085_install-temurin-jdk.ps1,0x0
+hm_004,malicious,,MalwareBazaar,test,cbecf60e5553795c1dc900d2848b143bfd9097109a4b9851d374e8724b23c0ef,,0x0
+hm_005,malicious,,MalwareBazaar,test,e96c3abaa3185534f1f6c5765b391ba017b75f9d2955a68fdd9b44d2c1f93fd7,,0x0
+hm_007,malicious,SnakeKeylogger,MalwareBazaar,test,c670939b8151c4b8f4feb92248ec391c79d911092463c6773215e88f1c92c350,,
+hm_008,malicious,SnakeKeylogger,MalwareBazaar,train,f654ae1078af4d8fbeb494be9fc9c0ed32039e08e09088c29dbecb81972b13f6,,
+hm_009,malicious,Formbook,MalwareBazaar,train,079ed8a3888c7976c6ab214f13bb615205f8c48d33267078089f67bff660180f,,
+hm_010,malicious,VIPKeylogger,MalwareBazaar,train,16f47436f7f7218d31bd902de7b58f4003a9c962946edaf52b7f3364e88944ba,,
+hm_011,malicious,Formbook,MalwareBazaar,train,041d1de301771850cd9bf425189e8376c4175435624fbb7896f9084d68ab6fd9,,
+hm_012,malicious,AgentTesla,MalwareBazaar,train,a4e1b9f8c5b042033d4706508a86a3dbdc4b0fe98ada13eeef37b2674dccd22a,,
+hm_013,malicious,,MalwareBazaar,train,ccb014ba9a9dd62a2ace683183fbcda8b577de7239afc2bd3eb01c8dade04b9c,,
+hm_014,malicious,AgentTesla,MalwareBazaar,test,e805cbd3029ee03d25cc42c990eb2f58a7f65c4a88e864a287e3a1a2c1cedbe1,,
+hm_015,malicious,RemcosRAT,MalwareBazaar,train,e6d81f3e45c61a47516820227d22bafe0266fef8eeb3f629f6995c90c3506a92,,
+hm_016,malicious,Formbook,MalwareBazaar,train,5c5fd3501c142aee580270869bdfa10af7e94fa89086fe8b12666c0580428d57,,
+hm_017,malicious,,MalwareBazaar,train,5cdfbead37505dccb8ba9704be19905e21e1786e01f70a738fe92e23720792be,,0x0
+hm_018,malicious,AgentTesla,MalwareBazaar,train,8564a2b3645ec26e4333ae0d291ad854b3e06d4a87df133a3d2bd1a32d8fdcff,,
+hm_019,malicious,,MalwareBazaar,train,1ff457d643e5246efb04861169153402345d50b0bb296443b93a87790909efd5,,0x0
+hm_020,malicious,INC,MalwareBazaar,train,adefbec6608c664c793d37e0a41a36ab19af1a5ba9e81e89e76252b49cfeb361,,0x0
+hm_021,malicious,PhantomStealer,MalwareBazaar,test,a6f26e627cc0f76cddd335fa29a515f6ed353614ce54d2b827135f75670e1694,,
+hm_022,malicious,PhantomStealer,MalwareBazaar,train,b1fe5f839734cdc5a17ae84c36cf8af0ad2dc6992cd893e018d0153c89a4c836,,
+hm_023,malicious,njrat,MalwareBazaar,train,370d5d67e30773e2615d32ca4214aa7a556a51c0202e8252df49adfe09ec4604,,
+hm_024,malicious,njrat,MalwareBazaar,train,498401b1a45eae776af5e6a5ca16fc13ffed0692ac0e35adce365622a365465a,,
+hm_025,malicious,CobaltStrike,MalwareBazaar,test,5c9b7b7c112e154bed63bfa43ff606b7fcc79cb9668f99de032cc09fb6bacc90,,
+hm_026,malicious,AgentTesla,MalwareBazaar,train,b003c026b2e1e32e357d66d93ad46b45a5bec3552297d58aa19ae202462a8537,,
+hm_027,malicious,Konni,MalwareBazaar,train,805e6e6c170e6a35e062ea85d1a5f63b3b022359d27fa55537a54eb376db8094,,
+hm_028,malicious,Konni,MalwareBazaar,train,ec8c191ad171cf40461dc870b02f5c4e9904f9fec1191174d524b1fb3cbde47f,,0x0
+hm_029,malicious,DeerStealer,MalwareBazaar,train,cc3f06e03909b972c27a69c98ff5d768fd6dbd98ebdcd55720e24b5305e9f404,,0x0
+hm_030,malicious,,MalwareBazaar,train,a1dd8e2d3320f4524722ba32ae7e6841705a4792dbc69f6f3474ad2563f678b8,,0x0
+hm_031,malicious,,MalwareBazaar,test,303ffd1441ffa8acd02d744820623ed78ba4ccf4ad6a4db024135c4e7b316e80,,0x0
+hm_032,malicious,,MalwareBazaar,test,eee655f63b350b39178794a4f8d6093ba124f4fe95563396c9da163e0b349f96,,0x0
+hm_033,malicious,,MalwareBazaar,test,2d2a95ddad86b51aceba55a10dc9d66489e7188f50cb8cd1eff7af115d136966,,0x0
+hm_034,malicious,,MalwareBazaar,train,f25728c9f277b2c9214e7be2a16edc8174786d8402d9a9a5bbfe13243a31e001,,0x0
+hm_035,malicious,SalatStealer,MalwareBazaar,train,700d7caf6efe26cc31b6bbef7015036baebeb4e8116b433a15425746100e42d0,,0x0
+hm_036,malicious,ClickFix,MalwareBazaar,test,96f7d97b54a2831d82bf6d0bed7bf8085dcfd22de94dc45a60a1a4dd52826b1e,,0x0
+hm_037,malicious,VIPKeylogger,MalwareBazaar,test,83dd6364ef1a11aee67aad7e333691279e4f0f6b86c95214265a12fb8776aef6,,
+hm_038,malicious,a310Logger,MalwareBazaar,test,a6093c7a16fdfcd38a435628a5e1f1624e09846ead33d78aeb79892587cccf61,,
+hm_039,malicious,RemcosRAT,MalwareBazaar,test,c5a642cf2477e9e87eb9c3d8008b6d50befb6a5431d833bb4018bf73704fdad4,,
+hm_040,malicious,ClickFix,MalwareBazaar,test,4285ff6122efb1a9333f7a77b50c1cb8aa9cc3f380e6a144c2790828c0048596,,0x0
+hm_041,malicious,ClickFix,MalwareBazaar,test,5c0d45a3a32e88be503d9176574c95cfc3f569cedc756e96432ecb35d3074606,,0x0
+hm_042,malicious,,MalwareBazaar,test,670b2bf5b58ea667fbc3febe5e9fa3783175c7258a92e86e30c1512fcbd1c7f0,,0xC0000005
+hm_043,malicious,,MalwareBazaar,test,71131cc161bf19febc61f1174208529e9fc9de2a6fd2b60bcc78638657bd5692,,0x0
+hm_044,malicious,,MalwareBazaar,test,7553a8c92414849c18261a4596e46c8c71258ecb4d224544d53e23d3eaa3ca92,,0x0
+hm_045,malicious,,MalwareBazaar,test,4bc0014914404aa61d4adb137ef6b85dc197b3de2cd78ed6a692a648d94c39bd,,0x0
+hm_046,malicious,Arechclient2,MalwareBazaar,test,7be358c6fb07ebdb94412c652f94187d03c4b8a9ce0c34d6c235758adc590c7e,,0x0
+hm_047,malicious,ClickFix,MalwareBazaar,test,7eb0d8e8f74b298885fa0ec0a0ee1e87b03e27fbff5fe41ae99edacfaac2d1a3,,0xC0000409
+hm_048,malicious,Formbook,MalwareBazaar,train,ca6670841f7dd9e36d6e630e19a0e0f77167e49334752bb21ec84c92ddc7eb07,,
+hm_049,malicious,RemcosRAT,MalwareBazaar,test,c8ef25d664803cd43b5a877f059b699021215c1226383fb39279f37119434079,,
+hm_050,malicious,Formbook,MalwareBazaar,test,3088ac516680d4bc497a0d6fd54b4cb26bfa5687081f95f5fb63841b72acbcef,,
+hm_051,malicious,ACRStealer,MalwareBazaar,test,34a2f3bf3e131e794689b61d42c8415d0a9d5c1fd46e3aef12bb1f17f30db91c,,0x0
+hm_052,malicious,ACRStealer,MalwareBazaar,test,1541b17cf4b7cf252dd9790522f72d1c413422c0320fb24e09280228c2e5b17e,,0x0
+hm_053,malicious,ACRStealer,MalwareBazaar,test,024c7dce1273e6465e5ca49a25204cf2c550185f0150cfcae37e06934fb0d60f,,0x0
+hm_054,malicious,AgentTesla,MalwareBazaar,test,8012ca954822162b9552e97f26b7b4ad578cb21c92ab2929eb74eed1fdc92852,,
+hm_055,malicious,Formbook,MalwareBazaar,test,13d28c641475d9cb3b8d0ecfc30626e1289a9bdfbb6aa31b4d119f11b02fb17e,,
+hm_056,malicious,Formbook,MalwareBazaar,test,0f4bdea083137db9fb14b677d019c8dc6c87f40ab76e46512afbe05bd6a4f76b,,
+hm_057,malicious,Formbook,MalwareBazaar,test,9b1933ff196a946f3b43fdf9a4bea548301b8490f4142c3c3064c0c1a44a7946,,
+hm_058,malicious,Formbook,MalwareBazaar,test,3a1e7d2aaeb545d10018b4925a321de02d6ee47122de46c11c701b25a4f08d59,,
+hm_059,malicious,ACRStealer,MalwareBazaar,test,2ae5934befa552216204cf388ed9b7da322e20fb02b906168fc151c75d3002fb,,0x0
+hm_060,malicious,ACRStealer,MalwareBazaar,test,fb79b3cf3fe1752b147354c574106f6c89ed6cfeeec3b1919a0f30ccbcb856df,,0x0
+hm_062,malicious,LxBaseRAT,MalwareBazaar,not_used,3eba1e42c88f035ace13f7539bb43983bcd420a9b80522780b2897b8a8e25597,,
+hm_063,malicious,LummaStealer,MalwareBazaar,not_used,3afbba775a0b07bf7722f7bc1be6fee374f7ce324c660a2966f0848c749fd1a2,,0x0
+hm_068,malicious,a310Logger,MalwareBazaar,test,b280fa166a3b260b3d3c97f560a8236211f201ee69a2b86e968c9674d6d66497,,
+hm_070,malicious,WARDENStealer,MalwareBazaar,test,9d21cf8b5c3416a01bfcc7caab84b10f8de3eba88229e2fcd358d0970b6742b2,,0x0
+hm_071,malicious,WARDENStealer,MalwareBazaar,test,366156d36ada00719581954432cfe902ea1cfe1f8acccdd57ca491a284b87553,,0x0
+hm_072,malicious,WARDENStealer,MalwareBazaar,test,d9b6ea40ee6dd1ffa7b0fec6722484a08842cc07adb770c95ab6f2e914444573,,0x0
+hm_073,malicious,VShell,MalwareBazaar,test,8bb6c6974c13d4dd6a2e34136a2e4c840cef548e3f9e7caf707eb8518e6cd786,,0x0
+hm_074,malicious,CoinMiner,MalwareBazaar,not_used,002b263481f5decfd33dbe59496430a75e1b06d50d7d5bfef699c6b47e1c4919,,0x0
+hm_075,malicious,SheetRAT,MalwareBazaar,test,5fd3726cc58aa63531cdb3bc114faabc0e6ca9045592e3ea636cf3ac31177bf0,,
+hm_076,malicious,a310Logger,MalwareBazaar,test,46fa8e406baa2a1ed5741208381a6a37597458a14fad1d534ba4933c20ad1792,,
+mal_001,malicious,ACRStealer,MalwareBazaar,test,2d088ebd573a1e56ce2b17bcd7d899c30ed1739c52e83bc36fd18d2f1c931ce9,,0x0
+mal_002,malicious,Formbook,MalwareBazaar,train,1d40b886551802b1b2407eb8962bfb6d216ddfae804eb81be129a5ed238808f1,,
+mal_003,malicious,,MalwareBazaar,train,2f3dee0739dcaaf866c76738bc6e7826932e468a37027356274a018f1f350360,,0x0
+mal_004,malicious,,MalwareBazaar,test,3e6b4867e1c5ea27e72b0347342b6bb80c01c06394bb9373322ca2dadf5a7b81,,0x0
+mal_005,malicious,ACRStealer,MalwareBazaar,train,3ff4f41605d3b7d53e62005719c41423921c57ded7a72c2c6679e51e6ab89cc9,,
+mal_006,malicious,ACRStealer,MalwareBazaar,train,7a7174b0819123879bd36fea614d9fcb23747c0eb2952f140d903cb1926ff2f5,,0x0
+mal_007,malicious,ACRStealer,MalwareBazaar,train,7d29ead638414d002d0c60db258081385393e6f08348f77685f6f1a7cebb4bdf,,0x0
+mal_008,malicious,Vidar,MalwareBazaar,train,8bde885f98625269209a801cb24be5b1a53209e4a4856ca30f37442d42f04602,,0x0
+mal_009,malicious,pantera,MalwareBazaar,train,42b829ea5586978abccb9e7d9e3de2b4bf17fd2ab811c31a0c27c90a4a88b9dc,,
+mal_010,malicious,njrat,MalwareBazaar,train,98dbb1c22a026f46eb2dd2792b3b75b65a60db916f79818090bfe662ef028441,,0x0
+mal_011,malicious,ACRStealer,MalwareBazaar,train,227eed67bc0341815bfc553e1757fe1cd257d9e1fca3a9cdd13380096d0165ec,,0x0
+mal_012,malicious,Arechclient2,MalwareBazaar,train,8f8239a8b0e30eca06fce80fbf744a596d3a74bbe53f3a14d26e090bd4541397,,0x0
+mal_013,malicious,Formbook,MalwareBazaar,train,559a96bd2a718c9780b28944c45202da02a7742101f9dcd9d2a3c72cfb403997,,
+mal_014,malicious,Formbook,MalwareBazaar,train,463275f4b35ae0d358355a10d0b3b521d0be421fef3bec23d6b1be19e1a4ec70,,
+mal_015,malicious,Arechclient2,MalwareBazaar,train,a38f40577566f1bd0087c8ea1114664878ceeca700ea5f34cbcca4eab500f44e,,0x0
+mal_016,malicious,ZigClipper,MalwareBazaar,train,48ff473b3f8ec097950aab70dd93d51c274591efd786005de73a4c24ac6545be,,0x0
+mal_017,malicious,Vidar,MalwareBazaar,train,efe6312c44c25aa49f246dd488b229556aba23b46a40ad7f1ea0dec09da03f03,,0x0
+mal_018,malicious,Vidar,MalwareBazaar,test,f6fe88b7c90cfbfca749498320d01a147d019b8d8473c80557507a215352e4d5,,0x0
+mal_019,malicious,WailsLoader,MalwareBazaar,train,f83bbe06704086ae3e0a85eb3d465885696a1070ec0fd04be0dfd4601cbe50be,,
+mal_020,malicious,,MalwareBazaar,test,4a8ce1750c2bf9cc5428b74e29cb754c41114030f98abb73a4f731fad6c2abb9,,0x0
+mal_021,malicious,SnakeKeylogger,MalwareBazaar,train,99da07bf6dd825a5b5bd5d499e5e1a5f257d0bc87aa773b5832da0fdac0d0fd9,,
+mal_022,malicious,SnakeKeylogger,MalwareBazaar,train,e5aa0b1c39e9aa62e276ee07b50222f95c7a83fdf67b980534f2f97228d2399a,,
+mal_023,malicious,RemcosRAT,MalwareBazaar,train,b0f2fe074f097302568a247237554fb52e8001997671a3aa88adfff25e620ac1,,
+mal_024,malicious,AsyncRAT,MalwareBazaar,test,04c50ef404477631936fad3b6ad741d8c6eb498c5fe957b1dca734ebf9bb5796,,
+mal_025,malicious,AsyncRAT,MalwareBazaar,train,c40317bafe39ec13bd944009bd6c53e6db8430c488433fdace6a3527b26588bb,,0x0
+mal_026,malicious,AveMariaRAT,MalwareBazaar,train,b2660a2e88514b6fe1ff2f776c96ab852b0ce563c5a2258a199a2eb2bdb19a1d,,
+mal_028,malicious,AgentTesla,MalwareBazaar,train,93ad82dac79025bf842b385b082cee6607b0c3afcdd28d3b1532222954e55d5c,,
+mal_029,malicious,AsyncRAT,MalwareBazaar,train,754bd1a147a369aa267c09697306bbe9408365f3b64c77ceeca129f84b2061c6,,
+mal_030,malicious,Vidar,MalwareBazaar,train,2e3dacd403b29ba9551f339e19ace5b466fa7db57f43272593c9e9d3f8e882da,,0x0
+mal_032,malicious,XWorm,MalwareBazaar,train,4cb4f92d8b9314725ba5c0b3f40259442b50f2f18b6ed1517abc338480703fee,,0x0
+mal_033,malicious,VIPKeylogger,MalwareBazaar,train,4cc3964f108fc882c6ba277ba14da2535eb2c7caf774be24f59fe6f54e5348b9,,
+mal_034,malicious,PhantomStealer,MalwareBazaar,train,4cebf0ad3d6831e9a2ca006332d0b55c3e20c1b2f54dea59a3c4947b7a2eac9f,,
+mal_035,malicious,MassLogger,MalwareBazaar,test,6c75d9c69a97d1bee2c6802c9dd7bb652e76e58a8e01a4fec25120a5c78c2845,,
+mal_036,malicious,CobaltStrike,MalwareBazaar,train,07be0afdd645d8d0f8ccb48fa873932711325412adb9acf2179bda7bc6fa53f2,,
+mal_037,malicious,MassLogger,MalwareBazaar,train,8bb9c45af84748de25d99350a511df38bbd79d29d1571870f5aeb4b5ba61950a,,
+mal_038,malicious,LxBaseRAT,MalwareBazaar,train,47d55b8f04c66c808fdeda600a163f721a97df25011f7d4967593e8db021f06e,,0x0
+mal_039,malicious,XWorm,MalwareBazaar,train,99ef5b76507261c46a0c439da6ec77afcb5b01a127615baa64d017002cbf49a3,,0x0
+mal_040,malicious,NetSupport,MalwareBazaar,test,197c01de3a78c4f08ae805cda6a0796e4097644b695b19345a65cacc8fb13b00,,0x0
+mal_042,malicious,XWorm,MalwareBazaar,test,2579e3dbf510e05eba6f30ddf35140e52ca1ac43e147d6b621e3091729f13427,,
+mal_043,malicious,ZigClipper,MalwareBazaar,test,4603d1b3ece918536b331545efb568cc32b3c66692318c86297f0d72e299a205,,0x0
+mal_044,malicious,AzaleaAgent,MalwareBazaar,train,8919d4baa298e7b1b9b4161c720c75608280497b9a7b51da36fed754964fdcef,,0x0
+mal_045,malicious,LxBaseRAT,MalwareBazaar,train,86334d5784f41dd8bf4800108704783d17e296d1df409546ac13e31395fb3d6c,,
+mal_046,malicious,Expiro,MalwareBazaar,train,3178411da3808707a3b51cfbfe9e7de63f660ca231bfec8a54614627baee5bf7,,
+mal_047,malicious,VIPKeylogger,MalwareBazaar,train,a22ffe7358b8c515488c2582aa335730a5c7788effae97f5865a3217d91dfb47,,
+mal_049,malicious,NetSupport,MalwareBazaar,train,c57fa43fe729fc45ac725798a3f12d1eafcbe9b91c14046e98485033cb7e4fc9,,0x0
+mal_050,malicious,Kimsuky,MalwareBazaar,train,dfef36469751fbd84b2009a869a05ea71f1b4c3f808ace18d405a15c8d17ae00,,0x0
+mal_051,malicious,Kimsuky,MalwareBazaar,test,e54f95f0bc433c97026d8dcbabbf25181ac9199581f6f6365594243e2b182690,,0x0
+mal_052,malicious,Kimsuky,MalwareBazaar,train,ff6c6bd999d8b08fe87475c5e7526dfa1ab869eadbfc99c6f4df05c7da2970dd,,0x0
+mal_055,malicious,AgentTesla,MalwareBazaar,train,1fb0b0a0efd6dac97031183a16a3c1ffb7dbf4a77912280d741cd6fca29c47c5,,
+mal_056,malicious,SloppyRAT,MalwareBazaar,train,4777c49910b352e3c0eedd6ae9e5a74e1c68fe80e09e42fdb0622a1f74835e79,,0x0
+mal_057,malicious,VIPKeylogger,MalwareBazaar,train,b7267cc039371bf89534f50adc62ed19a3871053f0495e58223c83f49e66147a,,
+mal_058,malicious,VIPKeylogger,MalwareBazaar,train,d1a488a9ff7653dc23caf0183b151923a5892cc8193542ee3c60b79145d1bedd,,
